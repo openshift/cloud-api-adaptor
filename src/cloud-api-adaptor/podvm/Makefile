@@ -113,8 +113,8 @@ else
 		--build-arg PROFILE=production \
 		--build-arg IMAGE_VERSION \
 		--build-arg MKOSI_VERSION \
+		--build-arg TARGET_ARCH=$(if $(filter $(ARCH),$(shell uname -m)),,x86-64) \
 		--progress=plain \
-		$(DOCKER_OPTS) \
 		-o type=local,dest=./build \
 		--builder insecure-builder \
 		--allow security.insecure \
@@ -141,8 +141,8 @@ else
 		--build-arg PROFILE=debug \
 		--build-arg IMAGE_VERSION \
 		--build-arg MKOSI_VERSION \
+		--build-arg TARGET_ARCH=$(if $(filter $(ARCH),$(shell uname -m)),,x86-64) \
 		--progress=plain \
-		$(DOCKER_OPTS) \
 		-o type=local,dest=./build \
 		--builder insecure-builder \
 		--allow security.insecure \
