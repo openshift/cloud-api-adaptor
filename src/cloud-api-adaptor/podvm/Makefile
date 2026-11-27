@@ -114,6 +114,7 @@ else
 		--build-arg IMAGE_VERSION \
 		--build-arg MKOSI_VERSION \
 		--progress=plain \
+		$(DOCKER_OPTS) \
 		-o type=local,dest=./build \
 		--builder insecure-builder \
 		--allow security.insecure \
@@ -141,6 +142,7 @@ else
 		--build-arg IMAGE_VERSION \
 		--build-arg MKOSI_VERSION \
 		--progress=plain \
+		$(DOCKER_OPTS) \
 		-o type=local,dest=./build \
 		--builder insecure-builder \
 		--allow security.insecure \
