@@ -5,6 +5,11 @@ FROM ubuntu@sha256:0d39fcc8335d6d74d5502f6df2d30119ff4790ebbb60b364818d5112d9e3e
 ARG MKOSI_VERSION="v26"
 ARG PROFILE="debug"
 ARG IMAGE_VERSION="0.0.0"
+# Target architecture for the produced image (mkosi --architecture). Empty
+# means "follow the build container's architecture". Cross-building (e.g. an
+# x86-64 image from an arm64 container) relies on the host's binfmt_misc
+# handlers for package maintainer scripts, which Docker Desktop provides.
+ARG TARGET_ARCH=""
 
 ARG DEBIAN_FRONTEND=noninteractive
 
@@ -23,6 +28,7 @@ RUN apt-get update && \
 	mtools \
 	python3 \
 	debian-archive-keyring \
+	qemu-user-static \
 	zstd
 
 RUN mkdir -p /build
@@ -39,7 +45,7 @@ COPY mkosi.skeleton-sftp /image/mkosi.skeleton-sftp
 COPY mkosi.workspace /image/mkosi.workspace
 COPY resources /image/resources
 COPY mkosi.conf /image/mkosi.conf
-RUN --security=insecure mkosi --profile=$PROFILE --image-version=$IMAGE_VERSION
+RUN --security=insecure mkosi --profile=$PROFILE --image-version=$IMAGE_VERSION $(if [ -n "$TARGET_ARCH" ]; then echo "--architecture=$TARGET_ARCH"; fi)
 
 FROM scratch
 
