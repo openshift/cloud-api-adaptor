@@ -15,3 +15,20 @@ cat > "${BUILDROOT}/etc/udev/rules.d/66-azure-storage.rules" << 'UDEVRULES'
 # Azure data disk symlinks by LUN
 ACTION=="add|change", SUBSYSTEM=="block", ENV{ID_VENDOR}=="Msft", ENV{ID_MODEL}=="Virtual_Disk", PROGRAM="/bin/sh -c 'readlink /sys/block/%k/device 2>/dev/null | sed -n \"s/.*[:/]\\([0-9]*\\)$/\\1/p\"'", SYMLINK+="disk/azure/data/by-lun/%c"
 UDEVRULES
+
+# The kata-agent (built with the agent-policy feature) requires
+# /etc/kata-opa/default-policy.rego to exist and aborts at startup when it is
+# missing. The path is a symlink to /run/peerpod/policy.rego, populated at
+# boot by systemd-tmpfiles (tmpfiles.d/policy.conf) and by process-user-data
+# from the policy delivered via initdata.
+#
+# The symlink cannot be shipped in the source tree: some build systems
+# (e.g. Konflux) reject absolute symlinks in sources, which is why it was
+# removed from podvm/files in 6e42341e and recreated at build time in the
+# then-current qcow2/copy-files.sh (and later in the payload build,
+# 49f5a15e). The qcow2 build has since been removed in favour of mkosi,
+# which assembles the image from the binaries tree and never ran
+# copy-files.sh, so create the link here, at image build time. This is a
+# no-op where the symlink already comes in through the binaries tree.
+mkdir -p "${BUILDROOT}/etc/kata-opa"
+ln -sf /run/peerpod/policy.rego "${BUILDROOT}/etc/kata-opa/default-policy.rego"
