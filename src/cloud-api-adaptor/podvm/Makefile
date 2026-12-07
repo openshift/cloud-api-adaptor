@@ -51,6 +51,7 @@ define run_mkosi_in_container
 	docker run --rm --privileged \
 		-v "$(shell pwd)":/workspace \
 		-w /workspace \
+		$(DOCKER_OPTS) \
 		$(DISTRO_IMAGE) \
 		bash -c "$(PKG_INSTALL) bubblewrap coreutils git python3; mkdir -p /build; git clone -b $(MKOSI_VERSION) https://github.com/systemd/mkosi /build/mkosi; export PATH="/build/mkosi/bin:$$PATH"; mkosi --tools-tree=default --tools-tree-release=$(DISTRO_RELEASE) --tools-tree-distribution=$(DISTRO_NAME) --distribution=$(DISTRO_NAME) --release=$(DISTRO_RELEASE) $(DISTRO_REPOS) $(1)"
 endef
@@ -112,6 +113,7 @@ else
 		--build-arg PROFILE=production \
 		--build-arg IMAGE_VERSION \
 		--build-arg MKOSI_VERSION \
+		--build-arg TARGET_ARCH=$(if $(filter $(ARCH),$(shell uname -m)),,x86-64) \
 		--progress=plain \
 		-o type=local,dest=./build \
 		--builder insecure-builder \
@@ -139,6 +141,7 @@ else
 		--build-arg PROFILE=debug \
 		--build-arg IMAGE_VERSION \
 		--build-arg MKOSI_VERSION \
+		--build-arg TARGET_ARCH=$(if $(filter $(ARCH),$(shell uname -m)),,x86-64) \
 		--progress=plain \
 		-o type=local,dest=./build \
 		--builder insecure-builder \
