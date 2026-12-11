@@ -249,34 +249,34 @@ arches:
     name: gcc-toolset-15-runtime
     evr: 15.0-11.el10
     sourcerpm: gcc-toolset-15-15.0-11.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/git-2.52.0-1.el10.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/git-2.52.1-1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 47094
-    checksum: sha256:4464779a8cbf302e9b81ed7d82cb93d51e93205429688c439820bd372c6cb055
+    size: 46357
+    checksum: sha256:fd774fd7cda149e56ebad271549711cf92cc3eda067d6c82b2a14e126e29e12b
     name: git
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/git-core-2.52.0-1.el10.s390x.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/git-core-2.52.1-1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 5590153
-    checksum: sha256:fbed310394c8fc46a900422484876faac51a99b792a304d3639a8926b02b8fcf
+    size: 5589036
+    checksum: sha256:6d42ba9e6c85f1b3293a4651a5bb0d46bbce5b20d180e362531703e0ba91eda5
     name: git-core
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/git-core-doc-2.52.0-1.el10.noarch.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/git-core-doc-2.52.1-1.el10_3.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 3377934
-    checksum: sha256:0a69ab9204f3994ae5c16ca3e8fdf15a650918ca16c0e7c660c9afda69123142
+    size: 3379925
+    checksum: sha256:14cbe2d9317d361f09091925bc8d883cfed7cc7c4486b751d99c3e6ce92a06fb
     name: git-core-doc
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.s390x.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.2.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 602734
-    checksum: sha256:e36e53ee0ba391435b55452d6e3a555bfe91f2042725e6a97cdb83973c79e243
+    size: 599969
+    checksum: sha256:675ae4f3c4c63a6f67782d4a41c645c379037ecba26f8a5dfa9f2b7db72ed327
     name: glibc-devel
-    evr: 2.39-147.el10_3
-    sourcerpm: glibc-2.39-147.el10_3.src.rpm
+    evr: 2.39-147.el10_3.2
+    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/go-srpm-macros-3.8.0-1.el10.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 27259
@@ -284,41 +284,41 @@ arches:
     name: go-srpm-macros
     evr: 3.8.0-1.el10
     sourcerpm: go-rpm-macros-3.8.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-1.27.3-1.el10_3.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-1.27.4-3.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 1511061
-    checksum: sha256:1d8a13187927d2e2ac66e69f667b6193f2d5fa9c48e0f8563f150a0d991f8efd
+    size: 1511431
+    checksum: sha256:ace173e39d5fa21fd8900b77ae88049c55f44ab0cf1258a998c40a346965301c
     name: golang
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-bin-1.27.3-1.el10_3.s390x.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-bin-1.27.4-3.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 51512428
-    checksum: sha256:54208851fad3f2385f6a67b4796dbb8b99677c755f6799a6eaab0faff1d4fe0d
+    size: 51568112
+    checksum: sha256:a9c8ec78a516936d0d7e40f1ba7054190400fd83c5e1122c025b5a6c61d5e23b
     name: golang-bin
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-race-1.27.3-1.el10_3.s390x.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-race-1.27.4-3.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 1652235
-    checksum: sha256:7c7ceebde690d4436eb7908db939bdbd642610d3673c4a034ad8969e604bcdb2
+    size: 611391
+    checksum: sha256:b29e301c5bc5e7d6f4b8cc8e8c1cb776595ef12e3240e0032d8ee512bbd1302e
     name: golang-race
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-src-1.27.3-1.el10_3.noarch.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/g/golang-src-1.27.4-3.el10_3.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 13724919
-    checksum: sha256:5fea72016d906a4c9c06ff8266d228269f849156d8c7eb94048063288d2d50c4
+    size: 13738442
+    checksum: sha256:1001a4b5d746256b9e632c4293c85b3b962ede0694961ad2f87b1ec9397264ca
     name: golang-src
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/k/kernel-headers-6.12.0-264.19.1.el10_3.s390x.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/k/kernel-headers-6.12.0-264.24.1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 3577989
-    checksum: sha256:d45ba88bddd6489fe9873e744ab02639c8638e635ace759b8e80f8432df4d10d
+    size: 3602457
+    checksum: sha256:d8d3c7087cea583549264ceeb143d97eeafa780176709d3aac81c16cd28fbf8b
     name: kernel-headers
-    evr: 6.12.0-264.19.1.el10_3
-    sourcerpm: kernel-6.12.0-264.19.1.el10_3.src.rpm
+    evr: 6.12.0-264.24.1.el10_3
+    sourcerpm: kernel-6.12.0-264.24.1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/k/kernel-srpm-macros-1.0-29.el10.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 15292
@@ -487,13 +487,13 @@ arches:
     name: libxcrypt-devel
     evr: 4.4.36-10.el10
     sourcerpm: libxcrypt-4.4.36-10.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/l/libzstd-devel-1.5.5-9.el10.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/l/libzstd-devel-1.5.5-9.el10_3.1.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 54242
-    checksum: sha256:1c7010e32e9c8d45be58a2ff870e441ec19b91b4e829d64d5eb8e2468f2ca9f4
+    size: 57524
+    checksum: sha256:fe205f12b0cac79759c5e3a28f7ad010c76c7fcce9f0284b4ecf8fccaa4b2e5c
     name: libzstd-devel
-    evr: 1.5.5-9.el10
-    sourcerpm: zstd-1.5.5-9.el10.src.rpm
+    evr: 1.5.5-9.el10_3.1
+    sourcerpm: zstd-1.5.5-9.el10_3.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/l/llvm-22.1.8-1.el10.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 24840359
@@ -578,13 +578,13 @@ arches:
     name: openblas-srpm-macros
     evr: 2-19.el10
     sourcerpm: openblas-srpm-macros-2-19.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/o/openssl-devel-3.5.9-1.el10_3.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/o/openssl-devel-3.5.10-1.el10_3.s390x.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 4430229
-    checksum: sha256:464e159064f1888f5abcab7bf41c4b07de5a8754169e5db42bb5009044a3ac6a
+    size: 4458344
+    checksum: sha256:a85a8624662775677601d3a1edc69a37df1d4f097eadd1fceafbd6216c29c9e7
     name: openssl-devel
-    evr: 1:3.5.9-1.el10_3
-    sourcerpm: openssl-3.5.9-1.el10_3.src.rpm
+    evr: 1:3.5.10-1.el10_3
+    sourcerpm: openssl-3.5.10-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/p/package-notes-srpm-macros-0.5-13.el10.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 10941
@@ -1131,13 +1131,13 @@ arches:
     name: perl-Getopt-Std
     evr: 1.14-515.el10_2
     sourcerpm: perl-5.40.2-515.el10_2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/p/perl-Git-2.52.0-1.el10.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/p/perl-Git-2.52.1-1.el10_3.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
-    size: 44019
-    checksum: sha256:3294e57cc05763a07f3ee1d1f1f3707d2b88afee72fb9fb90215bcce9e5d7a36
+    size: 43253
+    checksum: sha256:eac04f0a482a90ac1d5003a691ccc6470c0ef27a2db6be0b2e1dbe5b22576d8c
     name: perl-Git
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/p/perl-HTTP-Tiny-0.088-512.el10.noarch.rpm
     repoid: ubi-10-for-s390x-appstream-rpms
     size: 61006
@@ -2363,13 +2363,13 @@ arches:
     name: file
     evr: 5.45-12.el10
     sourcerpm: file-5.45-12.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/g/glibc-gconv-extra-2.39-147.el10_3.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/g/glibc-gconv-extra-2.39-147.el10_3.2.s390x.rpm
     repoid: ubi-10-for-s390x-baseos-rpms
-    size: 1782775
-    checksum: sha256:290651430606ed1979ea730ce8de1e14e0d90a4c3237bbb044646f8c85a77ed5
+    size: 1784310
+    checksum: sha256:1ef8b01c3b8fa0f204c75baf2cdee66c84fdc63a1da402eed2e6a9d5f4e0d831
     name: glibc-gconv-extra
-    evr: 2.39-147.el10_3
-    sourcerpm: glibc-2.39-147.el10_3.src.rpm
+    evr: 2.39-147.el10_3.2
+    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/g/gnupg2-2.4.5-5.el10.s390x.rpm
     repoid: ubi-10-for-s390x-baseos-rpms
     size: 2912221
@@ -2685,13 +2685,13 @@ arches:
     name: device-mapper-devel
     evr: 10:1.02.215-3.el10
     sourcerpm: lvm2-2.03.41-3.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/codeready-builder/os/Packages/g/glibc-static-2.39-147.el10_3.s390x.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/codeready-builder/os/Packages/g/glibc-static-2.39-147.el10_3.2.s390x.rpm
     repoid: codeready-builder-for-ubi-10-s390x-rpms
-    size: 1326094
-    checksum: sha256:769bc468f460bb96d4eb9d9da7a1ed6ebbd3ec348b2c11032653e31da6cabe0e
+    size: 1322982
+    checksum: sha256:2632f0e834c5595881e7c4d4790421b156b8d35114153d4f6c44db2ba137e922
     name: glibc-static
-    evr: 2.39-147.el10_3
-    sourcerpm: glibc-2.39-147.el10_3.src.rpm
+    evr: 2.39-147.el10_3.2
+    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/codeready-builder/os/Packages/l/libxcrypt-static-4.4.36-10.el10.s390x.rpm
     repoid: codeready-builder-for-ubi-10-s390x-rpms
     size: 104006
@@ -2720,13 +2720,13 @@ arches:
     name: libomp-devel
     evr: 22.1.8-1.el10
     sourcerpm: llvm-22.1.8-1.el10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/s390x/baseos/os/Packages/e/emacs-filesystem-29.4-17.el10_3.noarch.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/s390x/baseos/os/Packages/e/emacs-filesystem-29.4-19.el10_3.noarch.rpm
     repoid: rhel-10-for-s390x-baseos-rpms
-    size: 14541
-    checksum: sha256:68e1e052c0c34ea6f31fbb79373bb5d0932c7b32ed7c2a503f88f19ede9ef0f5
+    size: 14624
+    checksum: sha256:8e971b83ea9ad5e763d7da694bc7f101b52ad0a865969012aa62d63c677092f3
     name: emacs-filesystem
-    evr: 1:29.4-17.el10_3
-    sourcerpm: emacs-29.4-17.el10_3.src.rpm
+    evr: 1:29.4-19.el10_3
+    sourcerpm: emacs-29.4-19.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/s390x/codeready-builder/os/Packages/p/protobuf-compiler-3.19.6-15.el10_1.s390x.rpm
     repoid: codeready-builder-for-rhel-10-s390x-rpms
     size: 788021
@@ -2808,24 +2808,24 @@ arches:
     checksum: sha256:55ba22470ff297abc69ddf59b8317087793d53219131a51a5e96d14279dc702d
     name: gcc-toolset-15-gcc
     evr: 15.2.1-8.2.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/g/git-2.52.0-1.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/g/git-2.52.1-1.el10_3.src.rpm
     repoid: ubi-10-for-s390x-appstream-source-rpms
-    size: 8050887
-    checksum: sha256:57b2e6edcc8de562d6ce4b67068aadc9c2fe2f913f0076bbb9f4de04cb062faf
+    size: 8056569
+    checksum: sha256:021dd7614b7cb5e7b58c2c8b7f226d41142d87ef7ff3bc7063a0e1716fb2e370
     name: git
-    evr: 2.52.0-1.el10
+    evr: 2.52.1-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/g/go-rpm-macros-3.8.0-1.el10.src.rpm
     repoid: ubi-10-for-s390x-appstream-source-rpms
     size: 148306
     checksum: sha256:e17b956305b56030eb9013cbcb89e04dbd0daf23ea670fc9741eac9986dbc9e3
     name: go-rpm-macros
     evr: 3.8.0-1.el10
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/g/golang-1.27.3-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/g/golang-1.27.4-3.el10_3.src.rpm
     repoid: ubi-10-for-s390x-appstream-source-rpms
-    size: 37187689
-    checksum: sha256:0a2e4988bd41e3cb334c601ef9ce4a4ab8172b6fd7fa2dddb908953bd347c0f7
+    size: 37206225
+    checksum: sha256:1e15080e51df0296cbbf60b6dd40cf6e6ca743ad2ba3bff9d93ffab157fc177e
     name: golang
-    evr: 1.27.3-1.el10_3
+    evr: 1.27.4-3.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/source/SRPMS/Packages/k/kernel-srpm-macros-1.0-29.el10.src.rpm
     repoid: ubi-10-for-s390x-appstream-source-rpms
     size: 42878
@@ -3738,12 +3738,12 @@ arches:
     checksum: sha256:245174acca5e854ce75e50d6af712616372ec72d406913eaca635d7d759cc1ad
     name: gcc
     evr: 14.4.1-5.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.2.src.rpm
     repoid: ubi-10-for-s390x-baseos-source-rpms
-    size: 21749809
-    checksum: sha256:797e8dfaf418fd809bc50b91a1cf3471941bbdb0f171fbb7019c9e9affd969eb
+    size: 21760665
+    checksum: sha256:40803750eb88f5d1f49561f58cbe1be40086ae08d87375ee05007ec398451497
     name: glibc
-    evr: 2.39-147.el10_3
+    evr: 2.39-147.el10_3.2
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/g/gnupg2-2.4.5-5.el10.src.rpm
     repoid: ubi-10-for-s390x-baseos-source-rpms
     size: 7982082
@@ -3972,12 +3972,12 @@ arches:
     checksum: sha256:d818ec755433f9e2888ee9ac1ba154d792236216facd748677bf3c526c654e08
     name: openssh
     evr: 9.9p1-34.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/o/openssl-3.5.9-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/o/openssl-3.5.10-1.el10_3.src.rpm
     repoid: ubi-10-for-s390x-baseos-source-rpms
-    size: 54111102
-    checksum: sha256:231aac48ecf66f5be2516aae08c808047f29e46494f2402a089cde9765bef421
+    size: 54261756
+    checksum: sha256:c7bc02ee3f4fe46cedcd8341870f08b085f16a1aa9d8b8b4d193d3596de7d7fd
     name: openssl
-    evr: 1:3.5.9-1.el10_3
+    evr: 1:3.5.10-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/p/pcre2-10.44-1.5.el10_2.src.rpm
     repoid: ubi-10-for-s390x-baseos-source-rpms
     size: 2014435
@@ -4050,24 +4050,24 @@ arches:
     checksum: sha256:c86216ceed786604248d99596162801aa7b074172036e5e172651ced5655907f
     name: zlib-ng
     evr: 2.2.3-3.el10_1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/z/zstd-1.5.5-9.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/z/zstd-1.5.5-9.el10_3.1.src.rpm
     repoid: ubi-10-for-s390x-baseos-source-rpms
-    size: 2392292
-    checksum: sha256:3c453a23e181066ee5a664aad1f0a282090d0edb2b84bc76e120ddff0a00a870
+    size: 2400407
+    checksum: sha256:5f8840cdc98dcc5cb05b11693c92f708390ced4b06a9f822514fd0ae1074ddaa
     name: zstd
-    evr: 1.5.5-9.el10
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/s390x/baseos/source/SRPMS/Packages/e/emacs-29.4-17.el10_3.src.rpm
+    evr: 1.5.5-9.el10_3.1
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/s390x/baseos/source/SRPMS/Packages/e/emacs-29.4-19.el10_3.src.rpm
     repoid: rhel-10-for-s390x-baseos-source-rpms
-    size: 52332328
-    checksum: sha256:62f02be56d481c324571fe610d6111149e3b582bd6bd456ee9e88745bc64e757
+    size: 52336218
+    checksum: sha256:6dc455e8094142739538a115b8ba533819c486d90b9d2639239378d8573efa7a
     name: emacs
-    evr: 1:29.4-17.el10_3
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/s390x/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.19.1.el10_3.src.rpm
+    evr: 1:29.4-19.el10_3
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/s390x/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.24.1.el10_3.src.rpm
     repoid: rhel-10-for-s390x-baseos-source-rpms
-    size: 161661804
-    checksum: sha256:fb25a745ea47c5114b0b8807cf7168217ae3bc85c275c32295e7ca9b09c9118b
+    size: 161707378
+    checksum: sha256:75e361a11062c86be8bca991c21aa31737dca6ee3b5ff4a2303e5f8bf4a73b39
     name: kernel
-    evr: 6.12.0-264.19.1.el10_3
+    evr: 6.12.0-264.24.1.el10_3
   module_metadata: []
 - arch: x86_64
   packages:
@@ -4316,34 +4316,34 @@ arches:
     name: gcc-toolset-15-runtime
     evr: 15.0-11.el10
     sourcerpm: gcc-toolset-15-15.0-11.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/git-2.52.0-1.el10.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/git-2.52.1-1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 47138
-    checksum: sha256:622dffee89bf78f57e572f156d216e75785b184dc1db2b5ea943871d790b2abf
+    size: 46405
+    checksum: sha256:ded5dafbbe838cdf23ec4d742b1bf260821c22789842847d102496dfd734654a
     name: git
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/git-core-2.52.0-1.el10.x86_64.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/git-core-2.52.1-1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 5406101
-    checksum: sha256:bb244ca5fe4ad18b8e628861556b57569d51546d3e4f2a3f478dabc0f158712f
+    size: 5411650
+    checksum: sha256:b03e1dbf34184ec76fccf45e1dda9cacbdf284d6d79a164c7ecf190cb2a9fbd2
     name: git-core
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/git-core-doc-2.52.0-1.el10.noarch.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/git-core-doc-2.52.1-1.el10_3.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 3377934
-    checksum: sha256:0a69ab9204f3994ae5c16ca3e8fdf15a650918ca16c0e7c660c9afda69123142
+    size: 3379925
+    checksum: sha256:14cbe2d9317d361f09091925bc8d883cfed7cc7c4486b751d99c3e6ce92a06fb
     name: git-core-doc
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.x86_64.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.2.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 605458
-    checksum: sha256:eeea89d2dd0562dac83d0fd6637163f2ee1187056a2e418472065c3bfee6f8f1
+    size: 602640
+    checksum: sha256:ce639eb80162f3ffe48fabceee96b51c7d4c968b9e110e3d8555a7d3b440f27a
     name: glibc-devel
-    evr: 2.39-147.el10_3
-    sourcerpm: glibc-2.39-147.el10_3.src.rpm
+    evr: 2.39-147.el10_3.2
+    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/go-srpm-macros-3.8.0-1.el10.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 27259
@@ -4351,41 +4351,41 @@ arches:
     name: go-srpm-macros
     evr: 3.8.0-1.el10
     sourcerpm: go-rpm-macros-3.8.0-1.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-1.27.3-1.el10_3.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-1.27.4-3.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 1511109
-    checksum: sha256:1324a059b32fe6d28aac219a4eceb595416c2b5c1ac62876295d39d794ae61dd
+    size: 1511479
+    checksum: sha256:8609d2f8383cd891e398ef2fb965baba6f1b8593fe15f5e3f8ee1f5458b0be35
     name: golang
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-bin-1.27.3-1.el10_3.x86_64.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-bin-1.27.4-3.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 53126542
-    checksum: sha256:308a0fbba6bce25e1f9a87614a5d455cb5e386d350b1b920d54d1066ef2c735e
+    size: 53180654
+    checksum: sha256:a7737f8c59779ed91ac4c673156eb6070b06862d3c4089e52592834eef60f739
     name: golang-bin
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-race-1.27.3-1.el10_3.x86_64.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-race-1.27.4-3.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 1741860
-    checksum: sha256:db14aa3b0ce0b20691355e89d89a3e8899d946515d697cba6bcb247297e24a5e
+    size: 639121
+    checksum: sha256:7d6719375d087bd2415b51a0203e8bfc332790e0e5ddf4b600239ef4dffe4dc1
     name: golang-race
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-src-1.27.3-1.el10_3.noarch.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/golang-src-1.27.4-3.el10_3.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 13724919
-    checksum: sha256:5fea72016d906a4c9c06ff8266d228269f849156d8c7eb94048063288d2d50c4
+    size: 13738442
+    checksum: sha256:1001a4b5d746256b9e632c4293c85b3b962ede0694961ad2f87b1ec9397264ca
     name: golang-src
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.19.1.el10_3.x86_64.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.24.1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 3587365
-    checksum: sha256:2391d323bdbbf37526e50b959a70763b7917d7b79dcaee9aa756e6e0ea05925e
+    size: 3611797
+    checksum: sha256:ca1116371b3ad9c6bff73c98d929de754c0d6a971635a2ab42e8d9af688dee23
     name: kernel-headers
-    evr: 6.12.0-264.19.1.el10_3
-    sourcerpm: kernel-6.12.0-264.19.1.el10_3.src.rpm
+    evr: 6.12.0-264.24.1.el10_3
+    sourcerpm: kernel-6.12.0-264.24.1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-srpm-macros-1.0-29.el10.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 15292
@@ -4589,13 +4589,13 @@ arches:
     name: libxslt-devel
     evr: 1.1.39-9.el10
     sourcerpm: libxslt-1.1.39-9.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libzstd-devel-1.5.5-9.el10.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libzstd-devel-1.5.5-9.el10_3.1.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 54290
-    checksum: sha256:32221508cb051ea4425b083abaa53990ce717f085ee5da930a2ecf98bdd732ab
+    size: 57572
+    checksum: sha256:45ed84449d4fcb64850cfd0fe84abbad33612018181bf40f6f51407f851cffd2
     name: libzstd-devel
-    evr: 1.5.5-9.el10
-    sourcerpm: zstd-1.5.5-9.el10.src.rpm
+    evr: 1.5.5-9.el10_3.1
+    sourcerpm: zstd-1.5.5-9.el10_3.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/llvm-22.1.8-1.el10.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 24161764
@@ -4680,13 +4680,13 @@ arches:
     name: openblas-srpm-macros
     evr: 2-19.el10
     sourcerpm: openblas-srpm-macros-2-19.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/o/openssl-devel-3.5.9-1.el10_3.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/o/openssl-devel-3.5.10-1.el10_3.x86_64.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 4430344
-    checksum: sha256:66089419e8cfd699c8ee9333ce97954987eac66742484fcd3aa0c8f78c4dab2e
+    size: 4458177
+    checksum: sha256:27231ce440ed1dff01a7bdffbbd7fb2c4f41d6c300b6e0750420ad93c9e7b979
     name: openssl-devel
-    evr: 1:3.5.9-1.el10_3
-    sourcerpm: openssl-3.5.9-1.el10_3.src.rpm
+    evr: 1:3.5.10-1.el10_3
+    sourcerpm: openssl-3.5.10-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/package-notes-srpm-macros-0.5-13.el10.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 10941
@@ -5233,13 +5233,13 @@ arches:
     name: perl-Getopt-Std
     evr: 1.14-515.el10_2
     sourcerpm: perl-5.40.2-515.el10_2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Git-2.52.0-1.el10.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Git-2.52.1-1.el10_3.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
-    size: 44019
-    checksum: sha256:3294e57cc05763a07f3ee1d1f1f3707d2b88afee72fb9fb90215bcce9e5d7a36
+    size: 43253
+    checksum: sha256:eac04f0a482a90ac1d5003a691ccc6470c0ef27a2db6be0b2e1dbe5b22576d8c
     name: perl-Git
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-HTTP-Tiny-0.088-512.el10.noarch.rpm
     repoid: ubi-10-for-x86_64-appstream-rpms
     size: 61006
@@ -6486,13 +6486,13 @@ arches:
     name: file
     evr: 5.45-12.el10
     sourcerpm: file-5.45-12.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/g/glibc-gconv-extra-2.39-147.el10_3.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/g/glibc-gconv-extra-2.39-147.el10_3.2.x86_64.rpm
     repoid: ubi-10-for-x86_64-baseos-rpms
-    size: 1750048
-    checksum: sha256:5657bc1e0200c6c2c21c936046b37d978fd233cbf03d43e53e5363e05d7f7ca5
+    size: 1748205
+    checksum: sha256:678df7916ccf68db90fefb64c7464661ec1064bd701de27feda67e3cfcd44b8e
     name: glibc-gconv-extra
-    evr: 2.39-147.el10_3
-    sourcerpm: glibc-2.39-147.el10_3.src.rpm
+    evr: 2.39-147.el10_3.2
+    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/g/gnupg2-2.4.5-5.el10.x86_64.rpm
     repoid: ubi-10-for-x86_64-baseos-rpms
     size: 2849228
@@ -6808,13 +6808,13 @@ arches:
     name: device-mapper-devel
     evr: 10:1.02.215-3.el10
     sourcerpm: lvm2-2.03.41-3.el10.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/codeready-builder/os/Packages/g/glibc-static-2.39-147.el10_3.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/codeready-builder/os/Packages/g/glibc-static-2.39-147.el10_3.2.x86_64.rpm
     repoid: codeready-builder-for-ubi-10-x86_64-rpms
-    size: 1682184
-    checksum: sha256:9727cfeb18788f58dfaf52fc15b46d47087347a8aa3e7085acd6250574e6c7ae
+    size: 1679849
+    checksum: sha256:7525ef3929a31c397d1ef0941a3affa874a8975f15494685335068935baf8ad7
     name: glibc-static
-    evr: 2.39-147.el10_3
-    sourcerpm: glibc-2.39-147.el10_3.src.rpm
+    evr: 2.39-147.el10_3.2
+    sourcerpm: glibc-2.39-147.el10_3.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/codeready-builder/os/Packages/l/libxcrypt-static-4.4.36-10.el10.x86_64.rpm
     repoid: codeready-builder-for-ubi-10-x86_64-rpms
     size: 99099
@@ -6829,13 +6829,13 @@ arches:
     name: json-c-devel
     evr: 0.18-3.el10
     sourcerpm: json-c-0.18-3.el10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/e/emacs-filesystem-29.4-17.el10_3.noarch.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/e/emacs-filesystem-29.4-19.el10_3.noarch.rpm
     repoid: rhel-10-for-x86_64-baseos-rpms
-    size: 14541
-    checksum: sha256:68e1e052c0c34ea6f31fbb79373bb5d0932c7b32ed7c2a503f88f19ede9ef0f5
+    size: 14624
+    checksum: sha256:8e971b83ea9ad5e763d7da694bc7f101b52ad0a865969012aa62d63c677092f3
     name: emacs-filesystem
-    evr: 1:29.4-17.el10_3
-    sourcerpm: emacs-29.4-17.el10_3.src.rpm
+    evr: 1:29.4-19.el10_3
+    sourcerpm: emacs-29.4-19.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/codeready-builder/os/Packages/p/protobuf-compiler-3.19.6-15.el10_1.x86_64.rpm
     repoid: codeready-builder-for-rhel-10-x86_64-rpms
     size: 807982
@@ -6931,24 +6931,24 @@ arches:
     checksum: sha256:55ba22470ff297abc69ddf59b8317087793d53219131a51a5e96d14279dc702d
     name: gcc-toolset-15-gcc
     evr: 15.2.1-8.2.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/g/git-2.52.0-1.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/g/git-2.52.1-1.el10_3.src.rpm
     repoid: ubi-10-for-x86_64-appstream-source-rpms
-    size: 8050887
-    checksum: sha256:57b2e6edcc8de562d6ce4b67068aadc9c2fe2f913f0076bbb9f4de04cb062faf
+    size: 8056569
+    checksum: sha256:021dd7614b7cb5e7b58c2c8b7f226d41142d87ef7ff3bc7063a0e1716fb2e370
     name: git
-    evr: 2.52.0-1.el10
+    evr: 2.52.1-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/g/go-rpm-macros-3.8.0-1.el10.src.rpm
     repoid: ubi-10-for-x86_64-appstream-source-rpms
     size: 148306
     checksum: sha256:e17b956305b56030eb9013cbcb89e04dbd0daf23ea670fc9741eac9986dbc9e3
     name: go-rpm-macros
     evr: 3.8.0-1.el10
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/g/golang-1.27.3-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/g/golang-1.27.4-3.el10_3.src.rpm
     repoid: ubi-10-for-x86_64-appstream-source-rpms
-    size: 37187689
-    checksum: sha256:0a2e4988bd41e3cb334c601ef9ce4a4ab8172b6fd7fa2dddb908953bd347c0f7
+    size: 37206225
+    checksum: sha256:1e15080e51df0296cbbf60b6dd40cf6e6ca743ad2ba3bff9d93ffab157fc177e
     name: golang
-    evr: 1.27.3-1.el10_3
+    evr: 1.27.4-3.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/k/kernel-srpm-macros-1.0-29.el10.src.rpm
     repoid: ubi-10-for-x86_64-appstream-source-rpms
     size: 42878
@@ -7879,12 +7879,12 @@ arches:
     checksum: sha256:245174acca5e854ce75e50d6af712616372ec72d406913eaca635d7d759cc1ad
     name: gcc
     evr: 14.4.1-5.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.39-147.el10_3.2.src.rpm
     repoid: ubi-10-for-x86_64-baseos-source-rpms
-    size: 21749809
-    checksum: sha256:797e8dfaf418fd809bc50b91a1cf3471941bbdb0f171fbb7019c9e9affd969eb
+    size: 21760665
+    checksum: sha256:40803750eb88f5d1f49561f58cbe1be40086ae08d87375ee05007ec398451497
     name: glibc
-    evr: 2.39-147.el10_3
+    evr: 2.39-147.el10_3.2
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/gnupg2-2.4.5-5.el10.src.rpm
     repoid: ubi-10-for-x86_64-baseos-source-rpms
     size: 7982082
@@ -8119,12 +8119,12 @@ arches:
     checksum: sha256:d818ec755433f9e2888ee9ac1ba154d792236216facd748677bf3c526c654e08
     name: openssh
     evr: 9.9p1-34.el10_3
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/o/openssl-3.5.9-1.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/o/openssl-3.5.10-1.el10_3.src.rpm
     repoid: ubi-10-for-x86_64-baseos-source-rpms
-    size: 54111102
-    checksum: sha256:231aac48ecf66f5be2516aae08c808047f29e46494f2402a089cde9765bef421
+    size: 54261756
+    checksum: sha256:c7bc02ee3f4fe46cedcd8341870f08b085f16a1aa9d8b8b4d193d3596de7d7fd
     name: openssl
-    evr: 1:3.5.9-1.el10_3
+    evr: 1:3.5.10-1.el10_3
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/p/pcre2-10.44-1.5.el10_2.src.rpm
     repoid: ubi-10-for-x86_64-baseos-source-rpms
     size: 2014435
@@ -8203,28 +8203,28 @@ arches:
     checksum: sha256:c86216ceed786604248d99596162801aa7b074172036e5e172651ced5655907f
     name: zlib-ng
     evr: 2.2.3-3.el10_1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/z/zstd-1.5.5-9.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/z/zstd-1.5.5-9.el10_3.1.src.rpm
     repoid: ubi-10-for-x86_64-baseos-source-rpms
-    size: 2392292
-    checksum: sha256:3c453a23e181066ee5a664aad1f0a282090d0edb2b84bc76e120ddff0a00a870
+    size: 2400407
+    checksum: sha256:5f8840cdc98dcc5cb05b11693c92f708390ced4b06a9f822514fd0ae1074ddaa
     name: zstd
-    evr: 1.5.5-9.el10
+    evr: 1.5.5-9.el10_3.1
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/e/efi-rpm-macros-6-8.el10.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
     size: 40119
     checksum: sha256:8568f1c47bbe27f9fb1256625cf6c076115932b3c997141b3695cdb6638541f1
     name: efi-rpm-macros
     evr: 6-8.el10
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/e/emacs-29.4-17.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/e/emacs-29.4-19.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
-    size: 52332328
-    checksum: sha256:62f02be56d481c324571fe610d6111149e3b582bd6bd456ee9e88745bc64e757
+    size: 52336218
+    checksum: sha256:6dc455e8094142739538a115b8ba533819c486d90b9d2639239378d8573efa7a
     name: emacs
-    evr: 1:29.4-17.el10_3
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.19.1.el10_3.src.rpm
+    evr: 1:29.4-19.el10_3
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.24.1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
-    size: 161661804
-    checksum: sha256:fb25a745ea47c5114b0b8807cf7168217ae3bc85c275c32295e7ca9b09c9118b
+    size: 161707378
+    checksum: sha256:75e361a11062c86be8bca991c21aa31737dca6ee3b5ff4a2303e5f8bf4a73b39
     name: kernel
-    evr: 6.12.0-264.19.1.el10_3
+    evr: 6.12.0-264.24.1.el10_3
   module_metadata: []
