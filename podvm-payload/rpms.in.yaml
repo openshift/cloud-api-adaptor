@@ -33,4 +33,4 @@ arches:
   - s390x
 
 context:
-  image: registry.access.redhat.com/ubi10:10.3-1795201936
+  image: registry.access.redhat.com/ubi10:10.3-1796883846
