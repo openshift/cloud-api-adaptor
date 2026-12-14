@@ -183,7 +183,7 @@ RUN tar czvf /podvm-binaries.tar.gz -C /artifacts usr/ etc/
 
 
 ## FINAL IMAGE ##
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796253014
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.9-1796914298
 ARG VERSION
 ARG CPE_STRING
 
