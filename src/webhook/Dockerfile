@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM registry.access.redhat.com/ubi9/go-toolset:1.27.4-1797222830 AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:1.27.5-1797545153 AS builder
 USER root
 
 WORKDIR /workspace
